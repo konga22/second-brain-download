@@ -29,3 +29,9 @@
 ## 지우기
 
 응용 프로그램 폴더에서 앱을 휴지통으로 옮깁니다. 지식 폴더(`~/SecondBrain`)는 내 md 파일이라 남겨 둡니다. 플러그인은 연동 화면 [해제] 또는 `claude plugin uninstall second-brain@second-brain-local`.
+
+## 사용 허락
+
+Copyright © 2026 김민상. 개인·학습·비상업 목적이면 누구나 무료로 쓸 수 있습니다. 상업적 이용과 다시 배포는 허락이 필요합니다. 전체 조건은 [LICENSE.txt](LICENSE.txt)에 있고, 설치 파일 안에도 같은 파일과 글꼴(Pretendard, OFL-1.1) 고지가 들어 있습니다.
+
+홈 배경의 움직이는 생물 화면은 [@ClaudeDevs 게시물](https://x.com/ClaudeDevs/status/2121392666244186327)의 디자인 방향을 참고했습니다(코드는 쓰지 않음).

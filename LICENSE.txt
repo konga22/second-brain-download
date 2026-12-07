@@ -1,0 +1,43 @@
+세컨드 브레인 (Second Brain) 사용 허락
+
+Copyright © 2026 김민상 (Kim Minsang). All rights reserved.
+
+이 소프트웨어(맥 앱, brain 명령 도구, Claude Code 연동 묶음, 설치 파일)의 저작권은 김민상에게 있습니다.
+
+1. 허락하는 것
+   - 누구나 무료로 내려받아 설치하고, 개인 용도·학습·연구·수업 같은 비상업 목적으로 쓸 수 있습니다.
+
+2. 허락 없이 할 수 없는 것
+   - 판매하거나 유료 서비스·상품에 넣는 것 등 상업적 이용
+   - 고친 판을 포함해 이 소프트웨어를 다른 곳에 다시 배포하는 것
+   - 이름·아이콘·화면을 바꿔 자기 것처럼 내놓는 것
+   허락이 필요하면 GitHub konga22 로 연락해 주세요.
+
+3. 보증 없음
+   - 이 소프트웨어는 대학 기말 프로젝트로 만든 시연판이며 "있는 그대로" 제공됩니다.
+     쓰다가 생긴 문제(데이터 손실 포함)에 대해 저작권자는 책임지지 않습니다.
+   - 사용자의 지식(md 파일)은 사용자 맥에만 저장되며, 그 내용의 권리는 사용자에게 있습니다.
+
+4. 함께 들어 있는 오픈소스
+   - 앱에는 Flutter, SQLite, Pretendard 글꼴 등 오픈소스가 들어 있으며, 각각 원래 라이선스를 따릅니다.
+     Flutter와 패키지 고지는 앱 안의 NOTICES(Contents/Frameworks/App.framework/Resources/flutter_assets/NOTICES.Z)에,
+     Pretendard 글꼴(SIL Open Font License 1.1)의 고지는 이 설치 파일의 Licenses/Pretendard-OFL.txt에 있습니다.
+
+----------------------------------------------------------------------
+
+Second Brain — License
+
+Copyright © 2026 Kim Minsang. All rights reserved.
+
+Permission is granted to download, install and use this software free of charge
+for personal, educational, research and other non-commercial purposes.
+
+Without prior written permission you may not: use it commercially (including selling it
+or bundling it into paid products or services); redistribute it, modified or not;
+or present it, renamed or rebranded, as your own work.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Third-party components (Flutter, SQLite, Pretendard and others) remain under their own
+licenses; see NOTICES inside the app bundle and Licenses/Pretendard-OFL.txt.
